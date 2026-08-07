@@ -1,0 +1,59 @@
+name: Usage or access problem
+description: Report a reproducible SSH, RDP, storage, GPU, or software issue.
+title: "[Support]: "
+labels:
+  - support
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include passwords, tokens, private keys, or sensitive research data. Report security incidents privately as described in SECURITY.md.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - SSH access
+        - Remote desktop
+        - Storage or permissions
+        - GPU or long-running job
+        - Software environment
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Client environment
+      description: Operating system, terminal or RDP client, and relevant version.
+      placeholder: Windows 11, OpenSSH for Windows, Remote Desktop Connection
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+      description: Include the exact time and timezone, command, and sanitized error text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Checks already performed
+      description: Link the relevant guide section and paste only sanitized diagnostic output.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I removed credentials, keys, tokens, and sensitive data from this report.
+          required: true
+        - label: This is not an active security incident requiring private reporting.
+          required: true

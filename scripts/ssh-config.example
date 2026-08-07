@@ -1,0 +1,8 @@
+Host jie-lab
+    HostName 142.244.63.221
+    User YOUR_USERNAME
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 3

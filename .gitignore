@@ -1,0 +1,22 @@
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+ssh-config.local
+
+# Logs and temporary output
+*.log
+*.tmp
+*.pid

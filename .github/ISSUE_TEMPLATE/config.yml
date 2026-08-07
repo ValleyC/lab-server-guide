@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or credential incident
+    url: https://github.com/ValleyC/lab-server-guide/security
+    about: Follow SECURITY.md and contact a lab administrator privately; do not disclose secrets in an issue.
