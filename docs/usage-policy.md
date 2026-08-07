@@ -22,6 +22,14 @@ Lab members must not independently:
 
 Request a system change through the repository issue tracker. Include the technical requirement, version constraints, expected users, reproducibility impact, and a rollback consideration.
 
+## Power controls
+
+Power-off, reboot, suspend, and hibernate requests from unprivileged desktop sessions are denied by server policy. This protects other users' processes from an accidental click in GNOME or xrdp.
+
+For planned maintenance, an administrator must coordinate the downtime and run the appropriate command through `sudo` from a terminal. Do not attempt to bypass the policy, hold the chassis power button, or interrupt AC power.
+
+Short presses of the chassis power, reboot, suspend, and hibernate controls are configured to be ignored after the next scheduled reboot. A hardware-enforced long press cannot be intercepted by Ubuntu.
+
 ## Compute coordination
 
 The server has one GPU and no job scheduler. Before a long GPU run:

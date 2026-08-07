@@ -27,7 +27,7 @@ If the fingerprint changes unexpectedly, stop and contact the lab administrator 
 
 ## Use this repository
 
-Authorized lab members can clone the private repository and keep the guide current with Git:
+The repository is public so lab members can access the guide without repository invitations. Server access still requires an individually assigned account:
 
 ```bash
 git clone https://github.com/ValleyC/lab-server-guide.git
@@ -82,6 +82,7 @@ See [Storage and permissions](docs/storage-and-permissions.md) before moving dat
 | Command reference | [Common commands](docs/common-commands.md) |
 | Known failure modes | [Troubleshooting](docs/troubleshooting.md) |
 | Shared-system expectations | [Usage policy](docs/usage-policy.md) |
+| Resolved issues and pending maintenance | [Maintenance status](docs/maintenance-status.md) |
 
 ## Non-negotiable practices
 

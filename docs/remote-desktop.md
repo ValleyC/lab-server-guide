@@ -1,5 +1,8 @@
 # Remote desktop
 
+> [!NOTE]
+> Remote desktop access was tested successfully with a regular lab account on August 6, 2026. Earlier reports that remote desktop could not be used are no longer current.
+
 The server runs xrdp, but RDP is intentionally reachable only from the server itself. Access it through SSH:
 
 ```text
