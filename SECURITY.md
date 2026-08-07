@@ -15,7 +15,9 @@ If a password, API token, SSH private key, or other credential may have been exp
 
 ## Scope of this repository
 
-This repository intentionally contains connection endpoints and operational documentation for authorized lab members. It must remain private unless the infrastructure-specific details have been removed and a lab administrator approves publication.
+This repository is intentionally public so lab members can access the usage guide without a GitHub invitation. The documented SSH endpoint and host-key fingerprint are therefore public information; possession of them does not grant a server account.
+
+Keep infrastructure detail to the minimum required for normal use. Configuration files, credentials, private network topology, security-event evidence, and administrator-only procedures that would materially weaken the server must not be published here.
 
 Never add:
 
